@@ -1,0 +1,52 @@
+﻿# For more info on HTTP files go to https://aka.ms/vs/httpfile
+
+@WebApiHttpExample_HostAddress = https://localhost:7210
+
+@id=22342
+GET {{WebApiHttpExample_HostAddress}}/api/users/{{id}}
+Accept: application/json; charset=utf-8
+
+###
+
+POST {{WebApiHttpExample_HostAddress}}/api/users
+Content-Type: application/json; charset=utf-8
+{
+  "userId": 0,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com",
+  "phoneNumber": "123-456-7890",
+  "dateOfBirth": "1990-01-15"
+}
+
+###
+
+PUT {{WebApiHttpExample_HostAddress}}/api/users
+Content-Type: application/json
+{
+  "userId": 0,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com",
+  "phoneNumber": "123-456-7890",
+  "dateOfBirth": "1990-01-15"
+}
+
+###
+
+PATCH {{WebApiHttpExample_HostAddress}}/api/users/{{id}}
+Content-Type: application/json
+{
+  "userId": 0,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com",
+  "phoneNumber": "123-456-7890",
+  "dateOfBirth": "1990-01-15"
+}
+
+###
+
+DELETE {{WebApiHttpExample_HostAddress}}/api/users/{{id}}
+
+###
